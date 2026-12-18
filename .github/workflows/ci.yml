@@ -30,3 +30,8 @@ jobs:
 
       - name: Run Jest Tests
         run: npm test
+        timeout-minutes: 5
+        env:
+          NODE_ENV: test
+          JWT_ADMIN_SECRET_KEY: ${{ secrets.JWT_ADMIN_SECRET_KEY }}
+          JWT_REFRESH_SECRET_KEY: ${{ secrets.JWT_REFRESH_SECRET_KEY }}
