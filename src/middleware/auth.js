@@ -1,29 +1,61 @@
+
 const jwt = require("jsonwebtoken");
+
 const AuthMiddleware = (req, res, next) => {
-  const token = req.headers["authorization"];
-  if (!token) {
-    return res.status(500).json({
-      success: false,
-      message: "Token is required for Authentication",
-    });
-  }
-   const beararToken = token.split(" ")[1];
-    if (!beararToken) {
-      return res.status(402).json({
+  try {
+    // 1. Get Authorization Header
+    const authHeader = req.headers.authorization;
+
+    if (!authHeader || !authHeader.startsWith("Bearer ")) {
+      return res.status(401).json({
         success: false,
-        message: "Token is required",
+        message: "Bearer Access Token is required",
       });
     }
-  try {
-    const Decode = jwt.verify(beararToken, process.env.JWT_ADMIN_SECRET_KEY);
-    req.admin = Decode;
-    console.log(Decode);
+    // 2. Extract Token
+    const bearerToken = authHeader.slice(7).trim();
+
+    if (!bearerToken) {
+      return res.status(401).json({
+        success: false,
+        message: "Access Token is missing",
+      });
+    }
+
+    // 3. Verify Token
+    const decoded = jwt.verify(
+      bearerToken,
+      process.env.JWT_ADMIN_SECRET_KEY,
+      {
+        issuer: "my-app",
+        audience: "my-app-client",
+        algorithms: ["HS256"],
+      }
+    );
+
+    // 4. Store Admin Information
+    if (decoded.type === "refresh") {
+      return res.status(401).json({
+        success: false,
+        message: "Refresh Token is not allowed",
+      });
+    }
+
+    req.admin = decoded;
+
+    console.log("Authenticated Admin:", decoded.sub);
+
+    // 5. Next Controller
+    return next();
+
   } catch (error) {
-    return res.status(500).json({
+    return res.status(401).json({
       success: false,
-      message: error.message,
+      message: error.name === "TokenExpiredError"
+        ? "Access Token Expired"
+        : "Invalid Access Token",
     });
   }
-  return next();
 };
+
 module.exports = AuthMiddleware;

@@ -6,8 +6,8 @@ class validation {
         stripUnknown: true, //Removes properties that are not defined in the Joi schema. (Then after validation:emoved automatically.)
       });
       if (error) {
-        let errordetect = [];
-        for (let err of error.details) {
+        const  errordetect = [];
+        for (const err of error.details) {
           errordetect.push({
             field: err.path.join("."),
             message: err.message,

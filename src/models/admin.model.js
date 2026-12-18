@@ -19,6 +19,19 @@ const adminSchema = new mongoose.Schema(
       type: Boolean,
       default: false,
     },
+    RefreshTokenHash: {
+      type: String,
+      default: null,
+      select: false,
+    },
+    RefreshTokenExpiresAt: {
+      type: Date,
+      default: null,
+    },
+    lastLogin: {
+      type: Date,
+      default: null,
+    },
   },
   {
     timestamps: true,

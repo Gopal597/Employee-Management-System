@@ -1,15 +1,24 @@
+
 require("dotenv").config();
-const express=require("express")
-const app = express();
-app.use(express.json());
-app.use(express.urlencoded({ extended: true }));
+
+const app = require("./app");
+const logger = require("./src/utils/logger");
 const dbconnection = require("./src/config/dbcon");
-const AdminRoute = require("./src/router/admin.router");
-const EmployeeRouter=require("./src/router/employee.router")
-dbconnection();
-app.use("/employee",EmployeeRouter)
-app.use("/admin", AdminRoute);
+
 const port = process.env.PORT || 3000;
-app.listen(port, () => {
-  console.log(`Server is running on ${port}`);
-});
+
+const StartServer = async () => {
+  try {
+    await dbconnection();
+
+    app.listen(port, () => {
+      logger.info(`Server is connected on port ${port}`);
+    });
+
+  } catch (error) {
+    logger.error(error);
+    process.exit(1);
+  }
+};
+
+StartServer();

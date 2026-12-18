@@ -1,29 +1,26 @@
-const mongoose = require('mongoose');
+const mongoose = require("mongoose");
 const EmployeeSchema = new mongoose.Schema(
   {
     name: {
       type: String,
-      required: [true, 'Name is required'],
-      
+      required: [true, "Name is required"],
     },
     email: {
       type: String,
-      required: [true, 'Email is required'],
-     
+      required: [true, "Email is required"],
     },
     password: {
       type: String,
-      required: [true, 'Password is required'],
+      required: [true, "Password is required"],
     },
     phone: {
       type: String,
-      required: [true, 'Password is required'],
+      required: [true, "Password is required"],
     },
     role: {
       type: String,
-      default: 'employee',
-      enum: ['employee', 'admin'], 
-      default:"employee"
+      default: "employee",
+      enum: ["employee", "admin"],
     },
     isActive: {
       type: Boolean,
@@ -39,11 +36,10 @@ const EmployeeSchema = new mongoose.Schema(
     },
   },
   {
-    timestamps: true, 
-  }
+    timestamps: true,
+  },
 );
 
-
-const employeeModel = mongoose.model('employee', EmployeeSchema);
+const employeeModel = mongoose.model("employee", EmployeeSchema);
 
 module.exports = employeeModel;

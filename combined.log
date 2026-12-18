@@ -1,0 +1,704 @@
+{"level":"info","message":"Server is connected post on 3006","service":"webskitters-service","timestamp":"2026-11-17T14:31:06.866Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:31:20.124Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:33:20.988Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:33:30.411Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:34:11.902Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:34:23.762Z"}
+{"level":"info","message":{"email":"pandit542@gmail.com","name":"gopal pandit","password":"2003"},"service":"Admin-service","timestamp":"2026-11-17T14:34:30.115Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:34:56.070Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:36:35.944Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:38:15.449Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:39:01.904Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:39:11.071Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:39:18.954Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:39:26.765Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:40:56.465Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:41:34.940Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:41:40.528Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:43:45.490Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:46:17.672Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:48:06.142Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:48:33.906Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:48:59.594Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:49:10.125Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:49:24.677Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:49:39.571Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:50:30.447Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:50:32.769Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:51:03.619Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:51:58.505Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:52:11.923Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:52:59.100Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:53:18.831Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:53:21.992Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-17T14:53:22.512Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:53:31.643Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-17T14:53:32.196Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:53:35.427Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-17T14:53:35.954Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:53:45.384Z"}
+{"level":"error","message":"The `uri` parameter to `openUri()` must be a string, got \"undefined\". Make sure the first parameter to `mongoose.connect()` or `mongoose.createConnection()` is a string.","service":"Admin-service","stack":"MongooseError: The `uri` parameter to `openUri()` must be a string, got \"undefined\". Make sure the first parameter to `mongoose.connect()` or `mongoose.createConnection()` is a string.\n    at NativeConnection.createClient (C:\\Users\\Gopal Ch. Pandit\\OneDrive\\Desktop\\code\\Employee-system\\node_modules\\mongoose\\lib\\drivers\\node-mongodb-native\\connection.js:234:11)\n    at NativeConnection.openUri (C:\\Users\\Gopal Ch. Pandit\\OneDrive\\Desktop\\code\\Employee-system\\node_modules\\mongoose\\lib\\connection.js:1086:34)\n    at Mongoose.connect (C:\\Users\\Gopal Ch. Pandit\\OneDrive\\Desktop\\code\\Employee-system\\node_modules\\mongoose\\lib\\mongoose.js:475:15)\n    at Dbconnection (C:\\Users\\Gopal Ch. Pandit\\OneDrive\\Desktop\\code\\Employee-system\\src\\config\\dbcon.js:7:20)\n    at Object.<anonymous> (C:\\Users\\Gopal Ch. Pandit\\OneDrive\\Desktop\\code\\Employee-system\\index.js:16:1)\n    at Module._compile (node:internal/modules/cjs/loader:1804:14)\n    at Object..js (node:internal/modules/cjs/loader:1936:10)\n    at Module.load (node:internal/modules/cjs/loader:1525:32)\n    at Module._load (node:internal/modules/cjs/loader:1327:12)\n    at TracingChannel.traceSync (node:diagnostics_channel:328:14)","timestamp":"2026-11-17T14:53:45.392Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:54:08.672Z"}
+{"level":"error","message":"The `uri` parameter to `openUri()` must be a string, got \"undefined\". Make sure the first parameter to `mongoose.connect()` or `mongoose.createConnection()` is a string.","service":"Admin-service","stack":"MongooseError: The `uri` parameter to `openUri()` must be a string, got \"undefined\". Make sure the first parameter to `mongoose.connect()` or `mongoose.createConnection()` is a string.\n    at NativeConnection.createClient (C:\\Users\\Gopal Ch. Pandit\\OneDrive\\Desktop\\code\\Employee-system\\node_modules\\mongoose\\lib\\drivers\\node-mongodb-native\\connection.js:234:11)\n    at NativeConnection.openUri (C:\\Users\\Gopal Ch. Pandit\\OneDrive\\Desktop\\code\\Employee-system\\node_modules\\mongoose\\lib\\connection.js:1086:34)\n    at Mongoose.connect (C:\\Users\\Gopal Ch. Pandit\\OneDrive\\Desktop\\code\\Employee-system\\node_modules\\mongoose\\lib\\mongoose.js:475:15)\n    at Dbconnection (C:\\Users\\Gopal Ch. Pandit\\OneDrive\\Desktop\\code\\Employee-system\\src\\config\\dbcon.js:7:20)\n    at Object.<anonymous> (C:\\Users\\Gopal Ch. Pandit\\OneDrive\\Desktop\\code\\Employee-system\\index.js:16:1)\n    at Module._compile (node:internal/modules/cjs/loader:1804:14)\n    at Object..js (node:internal/modules/cjs/loader:1936:10)\n    at Module.load (node:internal/modules/cjs/loader:1525:32)\n    at Module._load (node:internal/modules/cjs/loader:1327:12)\n    at TracingChannel.traceSync (node:diagnostics_channel:328:14)","timestamp":"2026-11-17T14:54:08.679Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:54:21.826Z"}
+{"level":"error","message":"The `uri` parameter to `openUri()` must be a string, got \"undefined\". Make sure the first parameter to `mongoose.connect()` or `mongoose.createConnection()` is a string.","service":"Admin-service","stack":"MongooseError: The `uri` parameter to `openUri()` must be a string, got \"undefined\". Make sure the first parameter to `mongoose.connect()` or `mongoose.createConnection()` is a string.\n    at NativeConnection.createClient (C:\\Users\\Gopal Ch. Pandit\\OneDrive\\Desktop\\code\\Employee-system\\node_modules\\mongoose\\lib\\drivers\\node-mongodb-native\\connection.js:234:11)\n    at NativeConnection.openUri (C:\\Users\\Gopal Ch. Pandit\\OneDrive\\Desktop\\code\\Employee-system\\node_modules\\mongoose\\lib\\connection.js:1086:34)\n    at Mongoose.connect (C:\\Users\\Gopal Ch. Pandit\\OneDrive\\Desktop\\code\\Employee-system\\node_modules\\mongoose\\lib\\mongoose.js:475:15)\n    at Dbconnection (C:\\Users\\Gopal Ch. Pandit\\OneDrive\\Desktop\\code\\Employee-system\\src\\config\\dbcon.js:7:20)\n    at Object.<anonymous> (C:\\Users\\Gopal Ch. Pandit\\OneDrive\\Desktop\\code\\Employee-system\\index.js:16:1)\n    at Module._compile (node:internal/modules/cjs/loader:1804:14)\n    at Object..js (node:internal/modules/cjs/loader:1936:10)\n    at Module.load (node:internal/modules/cjs/loader:1525:32)\n    at Module._load (node:internal/modules/cjs/loader:1327:12)\n    at TracingChannel.traceSync (node:diagnostics_channel:328:14)","timestamp":"2026-11-17T14:54:21.833Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-17T14:54:29.443Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-17T14:54:30.315Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T04:00:16.344Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T04:00:16.976Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T04:06:22.580Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T04:06:23.183Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T04:06:26.676Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T04:06:27.209Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T04:06:52.257Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T04:06:52.829Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T04:09:19.483Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T04:09:20.093Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T04:10:53.915Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T04:10:54.514Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T04:13:29.979Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T04:13:30.984Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"adminId":"require","otp":"require"},"states":{"require":{"adminId":true,"otp":true}}},"backup":{"activePaths":{"default":{"_id":true,"createdAt":true},"modify":{"adminId":true,"otp":true}},"validationError":null},"cachedRequired":null,"inserting":true,"op":null,"saveOptions":null,"savedState":{},"saving":null,"validating":null,"validationError":null},"$isNew":false,"_doc":{"__v":0,"_id":"6afd25f03ae7f806b75c3dcb","adminId":"6afd25f03ae7f806b75c3dca","createdAt":"2026-11-18T04:13:36.294Z","otp":"8518"},"level":"info","message":"otp:","service":"Admin-service","timestamp":"2026-11-18T04:13:36.339Z"}
+{"level":"info","message":"Admin registered successfully: sterfew22@gmail.com","service":"Admin-service","timestamp":"2026-11-18T04:13:40.528Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T04:15:52.327Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T04:15:52.949Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T04:16:19.263Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T04:16:19.822Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T04:16:23.280Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T04:16:23.841Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T04:17:59.751Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T04:18:00.345Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"adminId":"require","otp":"require"},"states":{"require":{"adminId":true,"otp":true}}},"backup":{"activePaths":{"default":{"_id":true,"createdAt":true},"modify":{"adminId":true,"otp":true}},"validationError":null},"cachedRequired":null,"inserting":true,"op":null,"saveOptions":null,"savedState":{},"saving":null,"validating":null,"validationError":null},"$isNew":false,"_doc":{"__v":0,"_id":"6afd2717150c6e51c95fd6cc","adminId":"6afd2717150c6e51c95fd6cb","createdAt":"2026-11-18T04:18:31.751Z","otp":"9799"},"level":"info","message":"otp:","service":"Admin-service","timestamp":"2026-11-18T04:18:31.796Z"}
+{"level":"info","message":"Admin registered successfully: jack@yopmail.com","service":"Admin-service","timestamp":"2026-11-18T04:18:35.614Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T04:22:10.536Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T04:22:11.121Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T04:22:18.010Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T04:22:18.583Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T04:22:26.224Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T04:22:26.775Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:30:52.817Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:30:53.578Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:30:57.075Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:30:57.646Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:31:04.993Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:31:05.898Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:31:58.040Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:31:58.696Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:32:07.404Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:32:19.253Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:32:20.119Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:32:29.104Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:32:31.501Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:32:32.316Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:35:10.820Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:35:11.473Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:35:33.654Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:35:34.199Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:35:43.496Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:35:44.090Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:36:21.702Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:36:22.321Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:36:27.917Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:36:28.591Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:36:36.050Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:36:39.874Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:36:40.518Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:36:52.681Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:36:53.250Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:36:57.438Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:37:00.139Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:37:00.760Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:37:03.278Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:37:03.898Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:37:07.086Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:37:09.871Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:37:17.511Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:37:18.144Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:39:07.945Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:39:08.582Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:40:06.410Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:40:06.992Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:40:26.466Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:40:26.997Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:40:38.249Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:40:38.868Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:40:48.709Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:40:49.291Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:40:56.565Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:40:58.976Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:40:59.564Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:41:03.235Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:41:03.839Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:41:06.731Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:41:07.321Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:41:20.078Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:41:20.803Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:41:23.533Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:41:24.267Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:41:30.818Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:41:31.447Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:41:36.215Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:41:36.871Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:41:50.233Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:41:51.172Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:41:53.905Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:41:54.571Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:42:11.657Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:42:16.280Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:42:18.890Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:42:26.717Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:42:27.386Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:42:33.374Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:42:34.237Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:42:39.446Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:42:40.042Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:42:44.295Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:42:44.945Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:42:49.530Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:42:50.250Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:43:59.485Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:44:01.548Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:44:02.149Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:44:06.054Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:44:08.916Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:44:20.637Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:44:21.203Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:44:32.048Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:44:33.831Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:44:52.685Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:44:53.351Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:45:01.388Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:45:02.026Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:45:04.745Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:45:05.819Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:45:08.003Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:45:08.866Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:45:41.439Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:45:42.033Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:46:15.921Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:46:16.510Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:46:52.534Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:46:53.118Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:46:56.841Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:46:57.483Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:47:03.095Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:47:03.678Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:47:18.546Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:47:21.104Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:47:46.958Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:47:47.604Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:47:50.876Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:47:51.441Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:48:05.986Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:48:06.754Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:48:12.970Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:48:13.520Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:48:24.261Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:48:24.860Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:48:30.811Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:48:34.632Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:48:35.178Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:48:41.549Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:48:42.135Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:48:49.606Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:48:50.210Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:49:04.086Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:49:04.772Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:49:08.155Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:49:08.803Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:49:12.121Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:49:12.847Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:49:17.975Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:49:18.530Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:49:39.890Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:49:40.515Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:49:43.249Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:49:44.186Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:49:50.822Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:49:53.106Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:49:53.732Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:49:56.044Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:49:56.636Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:50:19.814Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:50:20.425Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:50:29.340Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:50:29.939Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:50:40.845Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:50:41.438Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:50:58.313Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:50:58.906Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:51:02.602Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:51:03.233Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:51:26.366Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:51:36.177Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:51:36.760Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:51:39.813Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:51:40.376Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:51:44.397Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:51:45.036Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:52:13.594Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:52:14.140Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:52:18.953Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:52:19.526Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:52:29.966Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:52:30.561Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:52:35.783Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:52:36.363Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:52:50.075Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:52:50.700Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:52:58.807Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:52:59.380Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:53:25.165Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:53:25.745Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:53:31.930Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:53:32.495Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:53:45.377Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:53:45.964Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:55:44.699Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:55:45.349Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:56:58.975Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:56:59.557Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:57:05.591Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:57:06.150Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:57:09.014Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:57:09.571Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:57:12.331Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:57:12.904Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T05:59:35.657Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T05:59:36.291Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T06:05:43.123Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T06:05:43.762Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T06:05:47.683Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T06:05:48.258Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T06:08:12.118Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T06:08:12.714Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T06:09:47.207Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T06:09:51.295Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T06:09:52.492Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T06:10:25.664Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T06:10:26.221Z"}
+{"level":"error","message":"Unauthorized: Admin context missing","service":"Admin-service","timestamp":"2026-11-18T06:10:29.212Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T06:15:49.248Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T06:15:50.282Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T06:20:10.456Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T06:20:12.705Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T06:20:15.478Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T06:46:11.117Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:16:18.901Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:16:19.568Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:17:03.260Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:17:03.793Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:17:06.063Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:17:08.691Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:17:09.277Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:17:17.951Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:17:18.556Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:17:28.184Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:17:28.796Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:18:01.743Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:18:02.404Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:18:15.919Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:18:16.453Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:18:25.912Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:18:26.493Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:18:41.021Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:18:41.597Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:18:49.176Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:18:49.732Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:19:10.523Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:19:11.091Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:19:13.713Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:19:17.817Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:19:21.833Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:19:22.416Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:19:45.384Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:19:45.982Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:19:51.619Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:19:52.309Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:20:03.409Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:20:03.958Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:20:08.349Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:20:08.892Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"adminId":"require","otp":"require"},"states":{"require":{"adminId":true,"otp":true}}},"backup":{"activePaths":{"default":{"_id":true,"createdAt":true},"modify":{"adminId":true,"otp":true}},"validationError":null},"cachedRequired":null,"inserting":true,"op":null,"saveOptions":null,"savedState":{},"saving":null,"validating":null,"validationError":null},"$isNew":false,"_doc":{"__v":0,"_id":"6afd8a573fb4dbf18bbde1b1","adminId":"6afd8a573fb4dbf18bbde1b0","createdAt":"2026-11-18T11:21:59.376Z","otp":"7208"},"level":"info","message":"otp:","service":"Admin-service","timestamp":"2026-11-18T11:21:59.428Z"}
+{"level":"info","message":"Admin registered successfully: deep@yopmail.com","service":"Admin-service","timestamp":"2026-11-18T11:22:03.370Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:22:48.107Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:22:48.738Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:22:59.277Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:22:59.810Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:23:04.068Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:23:04.654Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:23:30.976Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:23:31.514Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:24:19.206Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:24:19.806Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:27:05.323Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:27:06.116Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:30:04.724Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:30:05.296Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:33:09.333Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:33:09.914Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:33:25.938Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:33:26.601Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:33:30.417Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:33:31.028Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:33:46.174Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:33:47.659Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:34:10.103Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:34:10.994Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:55:27.210Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:55:34.933Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:55:35.445Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:55:41.905Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:55:53.022Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:55:53.543Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:56:22.656Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:56:23.418Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T11:56:26.194Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T11:56:26.687Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:08:09.498Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:08:10.118Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:08:16.514Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:08:51.545Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:08:52.048Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:09:02.872Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:09:03.469Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:09:32.335Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:09:32.884Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:09:35.824Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:09:36.391Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:10:01.920Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:10:02.480Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:10:10.428Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:10:11.015Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:10:21.992Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:10:22.589Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:10:36.042Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:10:36.608Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:10:58.726Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:10:59.279Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:11:03.220Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:11:03.805Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:11:28.047Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:11:28.663Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:11:40.578Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:11:41.162Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:11:43.664Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:11:44.185Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:11:47.436Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:11:47.976Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:11:52.594Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:11:53.189Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:12:04.743Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:12:05.445Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:23:36.694Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:23:37.283Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:24:32.918Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:24:33.489Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:24:39.520Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:24:40.247Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:25:20.755Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:25:21.284Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:25:26.423Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:25:27.094Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:25:31.742Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:25:34.291Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:25:34.832Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:27:03.207Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:27:03.784Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:27:12.175Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:27:12.734Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:27:45.672Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:27:46.264Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:27:53.931Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:27:54.673Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:28:02.271Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:28:02.873Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:28:38.304Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:28:38.868Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:28:43.180Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:28:43.775Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:28:52.593Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:28:53.112Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:28:58.649Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:28:59.221Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:29:08.861Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:29:09.414Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:29:11.960Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:29:12.493Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:29:49.185Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:29:49.721Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:30:19.031Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:30:19.873Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:30:26.295Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:30:27.359Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:30:32.526Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:30:36.880Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:30:37.539Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:30:43.712Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:30:48.191Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:30:48.731Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:30:54.681Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:30:55.204Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:31:21.981Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:31:22.665Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:31:31.037Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:31:34.453Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:31:35.043Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:31:44.848Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:31:45.989Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:31:55.467Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:31:56.060Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:32:02.977Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:32:03.547Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:32:15.473Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:32:21.743Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:32:22.495Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:32:25.195Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:32:25.706Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:32:40.914Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:32:41.751Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:32:46.646Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:32:47.603Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:32:53.353Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:32:54.153Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:33:13.198Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:33:13.770Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:33:16.942Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:33:17.537Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:33:26.884Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:33:27.504Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:33:31.393Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:33:31.975Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:33:37.055Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:33:37.651Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:33:45.467Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:33:46.045Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:33:48.554Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:33:49.128Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:34:24.878Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:34:25.395Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:34:47.199Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:34:48.083Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:36:59.901Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:37:00.921Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:37:05.658Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:37:08.937Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:37:09.555Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:37:24.878Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:37:25.511Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:37:51.056Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:37:51.641Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:38:01.685Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:38:02.346Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:38:10.303Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:38:11.017Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:38:15.931Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:38:16.691Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:38:21.168Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:38:22.372Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:38:30.704Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:38:31.248Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:38:34.612Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:38:35.186Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:38:42.497Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:38:43.070Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:38:45.358Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:38:45.872Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:38:55.651Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:38:57.828Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:38:58.445Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:39:03.972Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:39:04.575Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:39:07.117Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:39:07.708Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:39:40.562Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:39:42.844Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:39:43.360Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T12:48:48.938Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T12:48:49.506Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T15:06:18.748Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T15:06:19.415Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"adminId":"require","otp":"require"},"states":{"require":{"adminId":true,"otp":true}}},"backup":{"activePaths":{"default":{"_id":true,"createdAt":true},"modify":{"adminId":true,"otp":true}},"validationError":null},"cachedRequired":null,"inserting":true,"op":null,"saveOptions":null,"savedState":{},"saving":null,"validating":null,"validationError":null},"$isNew":false,"_doc":{"__v":0,"_id":"6afdbf3de54cf122538a1a2e","adminId":"6afdbf3de54cf122538a1a2d","createdAt":"2026-11-18T15:07:41.231Z","otp":"7092"},"level":"info","message":"otp:","service":"Admin-service","timestamp":"2026-11-18T15:07:41.662Z"}
+{"level":"info","message":"Admin registered successfully: kamaleshmaishal@gmail.com","service":"Admin-service","timestamp":"2026-11-18T15:07:46.381Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-18T15:10:10.866Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-18T15:10:12.035Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-19T11:36:39.973Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-19T11:36:40.688Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"adminId":"require","otp":"require"},"states":{"require":{"adminId":true,"otp":true}}},"backup":{"activePaths":{"default":{"_id":true,"createdAt":true},"modify":{"adminId":true,"otp":true}},"validationError":null},"cachedRequired":null,"inserting":true,"op":null,"saveOptions":null,"savedState":{},"saving":null,"validating":null,"validationError":null},"$isNew":false,"_doc":{"__v":0,"_id":"6afedf8ae1811e02496a20e3","adminId":"6afedf89e1811e02496a20e2","createdAt":"2026-11-19T11:37:46.057Z","otp":"4872"},"level":"info","message":"otp:","service":"Admin-service","timestamp":"2026-11-19T11:37:46.111Z"}
+{"level":"info","message":"Admin registered successfully: pandit@yopmail.com","service":"Admin-service","timestamp":"2026-11-19T11:37:50.121Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-19T11:38:51.264Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-19T11:38:51.952Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-19T11:38:54.863Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-19T11:38:57.508Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-19T11:38:58.296Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-19T11:39:33.821Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-19T11:39:34.410Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"adminId":"require","otp":"require"},"states":{"require":{"adminId":true,"otp":true}}},"backup":{"activePaths":{"default":{"_id":true,"createdAt":true},"modify":{"adminId":true,"otp":true}},"validationError":null},"cachedRequired":null,"inserting":true,"op":null,"saveOptions":null,"savedState":{},"saving":null,"validating":null,"validationError":null},"$isNew":false,"_doc":{"__v":0,"_id":"6afee0045dfda7fe1792da46","adminId":"6afee0045dfda7fe1792da45","createdAt":"2026-11-19T11:39:48.754Z","otp":"4498"},"level":"info","message":"otp:","service":"Admin-service","timestamp":"2026-11-19T11:39:48.801Z"}
+{"level":"info","message":"Admin registered successfully: pandit@yopmail.com","service":"Admin-service","timestamp":"2026-11-19T11:39:52.259Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T14:24:19.010Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T14:24:19.573Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"adminId":"require","otp":"require"},"states":{"require":{"adminId":true,"otp":true}}},"backup":{"activePaths":{"default":{"_id":true,"createdAt":true},"modify":{"adminId":true,"otp":true}},"validationError":null},"cachedRequired":null,"inserting":true,"op":null,"saveOptions":null,"savedState":{},"saving":null,"validating":null,"validationError":null},"$isNew":false,"_doc":{"__v":0,"_id":"6b01a9f241852d9372eccfda","adminId":"6b01a9f241852d9372eccfd9","createdAt":"2026-11-21T14:25:54.424Z","otp":"5453"},"level":"info","message":"otp:","service":"Admin-service","timestamp":"2026-11-21T14:25:54.475Z"}
+{"level":"info","message":"Admin registered successfully: kamaleshmaishal@gmail.com","service":"Admin-service","timestamp":"2026-11-21T14:25:58.343Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"adminId":"require","otp":"require"},"states":{"require":{"adminId":true,"otp":true}}},"backup":{"activePaths":{"default":{"_id":true,"createdAt":true},"modify":{"adminId":true,"otp":true}},"validationError":null},"cachedRequired":null,"inserting":true,"op":null,"saveOptions":null,"savedState":{},"saving":null,"validating":null,"validationError":null},"$isNew":false,"_doc":{"__v":0,"_id":"6b01aa7441852d9372eccfdc","adminId":"6b01aa7341852d9372eccfdb","createdAt":"2026-11-21T14:28:04.051Z","otp":"9463"},"level":"info","message":"otp:","service":"Admin-service","timestamp":"2026-11-21T14:28:04.189Z"}
+{"level":"info","message":"Admin registered successfully: kamaleshmaishal01@gmail.com","service":"Admin-service","timestamp":"2026-11-21T14:28:07.893Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"adminId":"require","otp":"require"},"states":{"require":{"adminId":true,"otp":true}}},"backup":{"activePaths":{"default":{"_id":true,"createdAt":true},"modify":{"adminId":true,"otp":true}},"validationError":null},"cachedRequired":null,"inserting":true,"op":null,"saveOptions":null,"savedState":{},"saving":null,"validating":null,"validationError":null},"$isNew":false,"_doc":{"__v":0,"_id":"6b01aad241852d9372eccfde","adminId":"6b01aad241852d9372eccfdd","createdAt":"2026-11-21T14:29:38.725Z","otp":"4314"},"level":"info","message":"otp:","service":"Admin-service","timestamp":"2026-11-21T14:29:38.777Z"}
+{"level":"info","message":"Admin registered successfully: kamaleshmaishal01@gmail.com","service":"Admin-service","timestamp":"2026-11-21T14:29:42.121Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T14:31:02.704Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T14:31:03.641Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T14:33:06.635Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T14:33:07.322Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T14:33:14.863Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T14:33:15.379Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T14:33:46.113Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T14:33:46.745Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"adminId":"require","otp":"require"},"states":{"require":{"adminId":true,"otp":true}}},"backup":{"activePaths":{"default":{"_id":true,"createdAt":true},"modify":{"adminId":true,"otp":true}},"validationError":null},"cachedRequired":null,"inserting":true,"op":null,"saveOptions":null,"savedState":{},"saving":null,"validating":null,"validationError":null},"$isNew":false,"_doc":{"__v":0,"_id":"6b01abce458f0813ddd4d390","adminId":"6b01abce458f0813ddd4d38f","createdAt":"2026-11-21T14:33:50.816Z","otp":"3232"},"level":"info","message":"otp:","service":"Admin-service","timestamp":"2026-11-21T14:33:50.859Z"}
+{"adminId":"6b01abce458f0813ddd4d38f","level":"info","message":"Admin registered successfully","service":"Admin-service","timestamp":"2026-11-21T14:33:53.943Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T14:34:31.714Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T14:34:32.323Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T14:35:04.631Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T14:35:05.233Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"adminId":"require","otp":"require"},"states":{"require":{"adminId":true,"otp":true}}},"backup":{"activePaths":{"default":{"_id":true,"createdAt":true},"modify":{"adminId":true,"otp":true}},"validationError":null},"cachedRequired":null,"inserting":true,"op":null,"saveOptions":null,"savedState":{},"saving":null,"validating":null,"validationError":null},"$isNew":false,"_doc":{"__v":0,"_id":"6b01ac1df99155eadab7594c","adminId":"6b01ac1df99155eadab7594b","createdAt":"2026-11-21T14:35:09.813Z","otp":"4295"},"level":"info","message":"otp:","service":"Admin-service","timestamp":"2026-11-21T14:35:09.855Z"}
+{"level":"info","message":"Admin registered successfully: kamaleshmaishal@gmail.com","service":"Admin-service","timestamp":"2026-11-21T14:35:13.426Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T14:38:04.340Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T14:38:05.005Z"}
+{"level":"info","message":"Admin registered successfully: kamaleshmaishal@gmail.com","service":"Admin-service","timestamp":"2026-11-21T14:38:11.527Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T14:41:13.563Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T14:41:14.182Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T14:42:17.945Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T14:42:18.707Z"}
+{"adminId":"6b01adfcd7fb4a82aaf29657","level":"info","message":"Admin registered successfully","service":"Admin-service","timestamp":"2026-11-21T14:43:12.148Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T14:44:39.310Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T14:44:39.929Z"}
+{"level":"info","message":"Admin registered successfully: sterfew22@gmail.com","service":"Admin-service","timestamp":"2026-11-21T14:46:33.153Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T14:47:21.254Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T14:47:21.847Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T14:50:46.972Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T14:50:47.956Z"}
+{"adminId":"6b01aff29a4b09f2c3ed34c6","level":"info","message":"Admin registered successfully","service":"Admin-service","timestamp":"2026-11-21T14:51:34.181Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T14:53:56.682Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T14:53:57.264Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T14:54:14.768Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T14:54:15.396Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T14:55:23.946Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T14:55:24.624Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T14:55:51.070Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T14:55:51.641Z"}
+{"accepted":["sterfew22@gmail.com"],"level":"info","message":"Mail sent response:","rejected":[],"service":"Admin-service","timestamp":"2026-11-21T14:55:59.968Z"}
+{"adminId":"6b01b0fbd744f1b995cd4680","level":"info","message":"Admin registered successfully","service":"Admin-service","timestamp":"2026-11-21T14:55:59.969Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T14:56:50.053Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T14:56:50.682Z"}
+{"adminId":"6b01b1b93b5d67b3aaf1a253","level":"info","message":"Admin registered successfully","service":"Admin-service","timestamp":"2026-11-21T14:59:08.476Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T15:27:32.688Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T15:27:33.353Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T15:27:55.324Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T15:27:55.878Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T15:36:23.798Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T15:36:24.475Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T16:40:00.315Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T16:40:00.917Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T16:40:15.828Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T16:40:16.340Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T16:41:24.243Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T16:41:24.829Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T16:41:27.673Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T16:41:28.553Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T16:41:55.218Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T16:41:55.802Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T16:42:04.152Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T16:42:04.748Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T16:42:09.657Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T16:42:11.930Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T16:42:12.513Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T16:42:17.113Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T16:42:18.620Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T17:39:47.800Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-21T17:39:48.417Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-21T18:24:32.187Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-22T10:15:34.120Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-22T10:15:34.700Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-22T10:16:41.749Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-22T10:16:42.547Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-22T10:16:56.058Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-22T10:16:58.739Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-22T10:17:01.076Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-22T10:17:01.593Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-22T10:17:08.106Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-22T10:17:10.858Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-22T10:17:13.470Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-22T10:17:14.372Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-22T10:17:17.777Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-22T10:17:21.357Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-11-22T10:17:22.298Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-11-22T10:18:37.155Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-12T10:12:44.533Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-12T10:12:45.071Z"}
+{"adminId":"6b1d1e1fb3ef9b0e1cbc16cc","level":"info","message":"Admin registered successfully","service":"Admin-service","timestamp":"2026-12-12T10:12:51.561Z"}
+{"adminId":"6b1d232eb3ef9b0e1cbc16ce","level":"info","message":"Admin registered successfully","service":"Admin-service","timestamp":"2026-12-12T10:34:26.190Z"}
+{"$__":{"activePaths":{"paths":{"__v":"init","_id":"init","createdAt":"init","email":"init","isVerified":"init","name":"init","password":"init","role":"init","updatedAt":"init"},"states":{"default":{},"init":{"__v":true,"_id":true,"createdAt":true,"email":true,"isVerified":true,"name":true,"password":true,"role":true,"updatedAt":true}}},"skipId":true},"$isNew":false,"_doc":{"__v":0,"_id":"6b1d232eb3ef9b0e1cbc16ce","createdAt":"2026-12-12T10:34:22.376Z","email":"siliguri.belem.am5787@yopmail.com","isVerified":true,"name":"gopal pandit","password":"$2b$10$3Eyw1gO2qC5FvLSTicSAwuiE/Z5EmhoWSnZW9XIUzwF.prSuQoRFS","role":"admin","updatedAt":"2026-12-12T10:34:56.129Z"},"level":"info","message":"admin","service":"Admin-service","timestamp":"2026-12-12T10:35:22.866Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-12T17:26:31.481Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-12T17:26:32.368Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-12T17:26:50.926Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T05:07:09.171Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T05:07:09.808Z"}
+{"adminId":"6b1e2847082443846c0ac23d","level":"info","message":"Admin registered successfully","service":"Admin-service","timestamp":"2026-12-13T05:08:27.261Z"}
+{"$__":{"activePaths":{"paths":{"RefreshTokenExpiresAt":"init","__v":"init","_id":"init","createdAt":"init","email":"init","isVerified":"init","lastLogin":"init","name":"init","password":"init","role":"init","updatedAt":"init"},"states":{"default":{},"init":{"RefreshTokenExpiresAt":true,"__v":true,"_id":true,"createdAt":true,"email":true,"isVerified":true,"lastLogin":true,"name":true,"password":true,"role":true,"updatedAt":true}}},"exclude":true,"selected":{"RefreshTokenHash":0},"skipId":true},"$isNew":false,"_doc":{"RefreshTokenExpiresAt":null,"__v":0,"_id":"6b1e2847082443846c0ac23d","createdAt":"2026-12-13T05:08:23.371Z","email":"chattogram.nanjing.bt8429@yopmail.com","isVerified":true,"lastLogin":null,"name":"gopal jana","password":"$2b$10$cr.EfLrUbfOH6bnxOZ7cZ.voKRU6w2U2.JuCYElITJHNSA2.AzPDC","role":"admin","updatedAt":"2026-12-13T05:09:11.480Z"},"level":"info","message":"admin","service":"Admin-service","timestamp":"2026-12-13T05:10:06.438Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T05:11:33.708Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T05:11:34.335Z"}
+{"$__":{"activePaths":{"paths":{"RefreshTokenExpiresAt":"init","__v":"init","_id":"init","createdAt":"init","email":"init","isVerified":"init","lastLogin":"init","name":"init","password":"init","role":"init","updatedAt":"init"},"states":{"default":{},"init":{"RefreshTokenExpiresAt":true,"__v":true,"_id":true,"createdAt":true,"email":true,"isVerified":true,"lastLogin":true,"name":true,"password":true,"role":true,"updatedAt":true}}},"exclude":true,"selected":{"RefreshTokenHash":0},"skipId":true},"$isNew":false,"_doc":{"RefreshTokenExpiresAt":"2026-12-20T05:10:06.640Z","__v":0,"_id":"6b1e2847082443846c0ac23d","createdAt":"2026-12-13T05:08:23.371Z","email":"chattogram.nanjing.bt8429@yopmail.com","isVerified":true,"lastLogin":"2026-12-13T05:10:06.641Z","name":"gopal jana","password":"$2b$10$cr.EfLrUbfOH6bnxOZ7cZ.voKRU6w2U2.JuCYElITJHNSA2.AzPDC","role":"admin","updatedAt":"2026-12-13T05:10:06.641Z"},"level":"info","message":"admin","service":"Admin-service","timestamp":"2026-12-13T05:11:37.886Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T05:12:53.793Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T05:12:54.497Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T05:13:02.731Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T05:13:03.379Z"}
+{"$__":{"activePaths":{"paths":{"RefreshTokenExpiresAt":"init","__v":"init","_id":"init","createdAt":"init","email":"init","isVerified":"init","lastLogin":"init","name":"init","password":"init","role":"init","updatedAt":"init"},"states":{"default":{},"init":{"RefreshTokenExpiresAt":true,"__v":true,"_id":true,"createdAt":true,"email":true,"isVerified":true,"lastLogin":true,"name":true,"password":true,"role":true,"updatedAt":true}}},"exclude":true,"selected":{"RefreshTokenHash":0},"skipId":true},"$isNew":false,"_doc":{"RefreshTokenExpiresAt":"2026-12-20T05:11:38.087Z","__v":0,"_id":"6b1e2847082443846c0ac23d","createdAt":"2026-12-13T05:08:23.371Z","email":"chattogram.nanjing.bt8429@yopmail.com","isVerified":true,"lastLogin":"2026-12-13T05:11:38.087Z","name":"gopal jana","password":"$2b$10$cr.EfLrUbfOH6bnxOZ7cZ.voKRU6w2U2.JuCYElITJHNSA2.AzPDC","role":"admin","updatedAt":"2026-12-13T05:11:38.093Z"},"level":"info","message":"admin","service":"Admin-service","timestamp":"2026-12-13T05:14:02.946Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T05:21:41.254Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T05:21:42.006Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T05:22:13.624Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T05:22:14.181Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T05:25:26.152Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T05:25:26.782Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T05:25:30.891Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T05:25:31.647Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T05:34:20.892Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T05:34:21.850Z"}
+{"adminId":"6b1e2ef12302c3f73937d1b9","level":"info","message":"Admin registered successfully","service":"Admin-service","timestamp":"2026-12-13T05:36:52.766Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T05:41:17.544Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T05:41:18.168Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T05:43:38.595Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T05:43:39.188Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T05:47:28.449Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T05:47:29.154Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T05:50:17.175Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T05:50:17.783Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T06:06:20.412Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T06:06:21.104Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T06:06:26.150Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T06:06:26.959Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T06:06:30.551Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T06:06:31.136Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T06:06:37.266Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T06:06:37.785Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T06:07:35.176Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T06:07:35.797Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T06:07:49.909Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T06:07:50.651Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T06:08:00.971Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T06:08:01.754Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T06:23:58.558Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T06:23:59.494Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T06:29:48.317Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T06:29:49.291Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T06:30:07.991Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T06:30:09.524Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T06:30:22.787Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T06:30:23.333Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T06:35:47.935Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T06:35:48.592Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-13T06:35:52.005Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-13T06:35:52.727Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-17T08:10:18.496Z"}
+{"level":"info","message":"Server is connected post on 3006","service":"Admin-service","timestamp":"2026-12-17T08:10:22.537Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-17T08:10:23.184Z"}
+{"level":"info","message":"Database is connected","service":"Admin-service","timestamp":"2026-12-18T07:54:21.405Z"}
+{"level":"info","message":"Server is connected on port 3006","service":"Admin-service","timestamp":"2026-12-18T07:54:21.425Z"}
+{"adminId":"6b24eeb8fb000323ec663673","level":"info","message":"Admin registered successfully","service":"Admin-service","timestamp":"2026-12-18T08:28:40.007Z"}
+{"adminId":"6b24eeb8fb000323ec663674","level":"info","message":"Admin registered successfully","service":"Admin-service","timestamp":"2026-12-18T08:28:40.195Z"}

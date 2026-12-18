@@ -7,7 +7,7 @@ async function VerifiedMail(req, admin) {
     otp: otp,
   });
   await OtpData.save();
-  console.log("otp:", OtpData);
+  // logger.info("otp:", OtpData);
   await transpoter.sendMail({
     from: process.env.EMAIL_FROM,
     to: admin.email,

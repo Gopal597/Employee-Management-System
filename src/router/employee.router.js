@@ -16,5 +16,10 @@ Route.put(
   EmployeeController.ChangeTemporaryPassword,
 );
 Route.get("/dashboard", Auth, EmployeeController.DashBoard);
-Route.post("/logout",validation.validate(EmployeeValidation.logoutemployee), Auth, EmployeeController.EmployeeLogout);
+Route.post(
+  "/logout",
+  validation.validate(EmployeeValidation.logoutemployee),
+  Auth,
+  EmployeeController.EmployeeLogout,
+);
 module.exports = Route;

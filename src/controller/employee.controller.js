@@ -1,9 +1,10 @@
 const Employee = require("../models/employee.model");
 const bcrypt = require("bcryptjs");
+const logger = require("../utils/logger");
 const jwt = require("jsonwebtoken");
 class EmployeeController {
   async EmployeeRegister(req, res) {
-    console.log(req.body);
+    logger.info(req.body);
     try {
       const { name, email, password } = req.body;
       if (!name || !email || !password) {

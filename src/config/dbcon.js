@@ -1,12 +1,13 @@
 const mongoose = require("mongoose");
+const logger = require("../utils/logger");
 const dns = require("dns");
-dns.setServers(["8.8.8.8"]);
+dns.setServers(["8.8.8.8", "8.8.4.4"]);
 const Dbconnection = async () => {
   try {
     await mongoose.connect(process.env.MONGODB_URL);
-    console.log("Database is connected");
+    logger.info("Database is connected");
   } catch (error) {
-    console.log(error);
+    logger.error(error);
   }
 };
 module.exports = Dbconnection;
